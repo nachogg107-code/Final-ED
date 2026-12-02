@@ -1,0 +1,10 @@
+JUSTIFICACIÓN DE LAS ESTRUCTURAS DE DATOS
+
+Parte obligatoria (set / map):
+-
+
+Criterio de ordenación (operator<):
+-
+
+Parte opcional (otras estructuras distintas de set/map):
+-

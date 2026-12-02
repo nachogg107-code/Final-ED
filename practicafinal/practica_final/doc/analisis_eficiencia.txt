@@ -1,0 +1,10 @@
+ANÁLISIS DE EFICIENCIA
+
+Inserción y búsqueda en set:
+-
+
+Inserción y búsqueda en map:
+-
+
+Impacto en la escalabilidad del sistema:
+-

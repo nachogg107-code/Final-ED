@@ -1,0 +1,6 @@
+CASOS DE PRUEBA (descripción y resultado esperado)
+
+1. Matricular un estudiante ya matriculado:
+2. Eliminar un estudiante con matrículas activas:
+3. Consultar información inexistente:
+4. Listados completos y ordenados:

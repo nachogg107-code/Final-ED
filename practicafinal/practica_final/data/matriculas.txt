@@ -1,0 +1,1 @@
+# Formato: id_estudiante;nombre de la asignatura   (una matrícula por línea)
