@@ -6,4 +6,4 @@
 
 // TODO: implementar altas/bajas, asignaturas, matrículas, consultas y ficheros
 
-class sistemaMAtriculas{}
+class sistemaMAtriculas{};
