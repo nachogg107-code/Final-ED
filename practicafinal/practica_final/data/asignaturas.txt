@@ -1,1 +1,13 @@
 # Formato: nombre de la asignatura   (una por línea)
+Estructuras de Datos
+Metodología de la Programación
+Inteligencia Artificial
+Fundamentos de Programación
+Algorítmica
+Redes de Computadores
+Bases de Datos
+Sistemas Operativos
+Cálculo
+Álgebra Lineal
+Física
+Ingeniería del Software
