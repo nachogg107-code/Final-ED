@@ -30,7 +30,7 @@ ESTRUCTURA DEL PROYECTO
   de C++ (cppreference) para el uso de std::map, std::set y ficheros (fstream/sstream).
 
 2. PARTICIPACIÓN DE CADA MIEMBRO DEL EQUIPO
-  - Miembro 1: Nour -> Implementación de la clase Menu con todos sus metodos 
+  - Miembro 1: Nour -> Implementación de la clase Menu y Estudiante con todos sus metodos 
   - Miembro 2: Nacho -> Implementación de la clase Asignatura con sus métodos y de main.cpp , contenido de doc (analisis de eficiencia_txt , justificación_estructural.txt y mainpage del Doxyfile), 
   contenido de data (asignatura.txt , estudiante.txt y matriculas.txt) 
   - Miembro 3: Jorge -> Implemntacion de la clase SistemaMatriculas con todos sus métodos
@@ -46,7 +46,6 @@ ESTRUCTURA DEL PROYECTO
     "Fundamentos de Programación".
   - Los nombres no se normalizan: "cálculo" y "Cálculo" se consideran
     asignaturas distintas, y un espacio al final del nombre también cuenta.
-  - El menú acepta IDs negativos o 0.
   - Al guardar, se pierden las líneas de comentario (#) de los ficheros de
     datos.
 
@@ -57,6 +56,7 @@ ESTRUCTURA DEL PROYECTO
   - cargarDatos y guardarDatos (src/SistemaMatriculas.cpp): para implementar
     la lectura y escritura de los ficheros, porque no teníamos claro cómo
     hacerlo. Después se revisó y se adaptó el código al proyecto.
+  - Menu.cpp: para organizar la estructura de la clase y sus funciones.
   - Menu.cpp y main.cpp: para completar el bucle del menú y para validar la
     entrada (evitar bucles infinitos al escribir texto en vez de un número y
     leer nombres con espacios).

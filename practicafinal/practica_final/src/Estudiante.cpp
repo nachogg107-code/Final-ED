@@ -3,11 +3,13 @@
  * @brief Implementación de la clase Estudiante.
  */
 #include <iostream>
+#include <cassert>
 #include "Estudiante.h"
 
 using namespace std;
 
-Estudiante::Estudiante(int id, const string& nombre) : id(id), nombre(nombre) {}
+Estudiante::Estudiante(int id, const string& nombre) : id(id), nombre(nombre) {assert(id >= 0 && "El id no puede ser negativo");
+}
 
 int Estudiante::getId() const {
     return id;
