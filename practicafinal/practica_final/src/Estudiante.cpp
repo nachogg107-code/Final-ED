@@ -12,6 +12,7 @@ using namespace std;
 
  Estudiante::Estudiante(int id, const string& nombre)
  : id(id), nombre(nombre) {}
+ 
  int Estudiante::getId() const {
  return id;
  }
