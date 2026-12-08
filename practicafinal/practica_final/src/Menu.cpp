@@ -22,7 +22,7 @@ void mostrarOpciones()const{
             7.Listar estudiantes\n
             8.Listar asignaturas\n
             9.Listar estudiantes de una asignatura\n
-            10.Listar asignaturas de un estudiante\n"
+            10.Listar asignaturas de un estudiante\n";
 }
 int leerOpcion(){
     int opcion;
