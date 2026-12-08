@@ -12,7 +12,7 @@ using namespace std;
 
  Estudiante::Estudiante(int id, const string& nombre)
  : id(id), nombre(nombre) {}
- int getId() const {
+ int Estudiante::getId() const {
  return id;
  }
  string Estudiante::getNombre() const {
@@ -22,5 +22,5 @@ using namespace std;
  cout << "ID: " << id << " Nombre: " << nombre;  
  }
  bool Estudiante::operator<(const Estudiante& otro) const{
-    return *this.id < otro.id;
+    return this->id < otro.id;
  }

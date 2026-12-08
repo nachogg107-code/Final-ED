@@ -2,7 +2,7 @@
  * @file Menu.cpp
  * @brief Implementación del menú interactivo.
  */
- #include <iostream>
+#include <iostream>
 #include <string>
 #include <map>
 #include <set>
@@ -11,85 +11,124 @@
 
 using namespace std;
 
-void mostrarOpciones()const{
-    cout << "Introducir numero:\n
-            1.Dar de alta a un estudiante\n
-            2.Dar de baja a un estuduante\n
-            3.Crear asignatura\n
-            4.Eliminar asignatura\n
-            5.Matricular estudiante\n
-            6.Desmatricular estudiante\n
-            7.Listar estudiantes\n
-            8.Listar asignaturas\n
-            9.Listar estudiantes de una asignatura\n
-            10.Listar asignaturas de un estudiante\n";
+/**
+ * @brief Muestra las opciones del menú.
+ */
+void Menu::mostrarOpciones() const {
+    cout << "Introducir numero:\n"
+            "1.Dar de alta a un estudiante\n"
+            "2.Dar de baja a un estuduante\n"
+            "3.Crear asignatura\n"
+            "4.Eliminar asignatura\n"
+            "5.Matricular estudiante\n"
+            "6.Desmatricular estudiante\n"
+            "7.Listar estudiantes\n"
+            "8.Listar asignaturas\n"
+            "9.Listar estudiantes de una asignatura\n"
+            "10.Listar asignaturas de un estudiante\n";
 }
-int leerOpcion(){
+
+/**
+ * @brief Lee una opción y la valida.
+ * @return Opción entre 1 y 10.
+ */
+int Menu::leerOpcion() {
     int opcion;
     cin >> opcion;
-    while(opcion>10 || opcion<=0){
+    while (opcion > 10 || opcion <= 0) {
         cout << "Opcion inválida. Introducir número entre 1 y 10";
         cin >> opcion;
     }
     return opcion;
 }
-void ejecutarOpcion(int opcion){
-    switch(opcion){
-        case 1:
+
+/**
+ * @brief Ejecuta la opción elegida.
+ * @param opcion Número de opción (1 a 10).
+ */
+void Menu::ejecutarOpcion(int opcion) {
+    switch (opcion) {
+        case 1: {
             int id;
             string nom;
             cout << "Introducir id y nombre del estudiante:\n";
             cin >> id;
             cin >> nom;
-           sistema.altaEstudiante(id, nom);
-        case 2:
+            sistema.altaEstudiante(id, nom);
+            break;
+        }
+        case 2: {
             int id;
             cout << "Introducir id del estudiante:\n";
             cin >> id;
             sistema.bajaEstudiante(id);
-        case 3:
-            int asig;
+            break;
+        }
+        case 3: {
+            string asig;
             cout << "Introducir nombre de la asignatura:\n";
             cin >> asig;
             sistema.crearAsignatura(asig);
-        case 4:
-            int asig;
+            break;
+        }
+        case 4: {
+            string asig;
             cout << "Introducir nombre de la asignatura:\n";
             cin >> asig;
             sistema.eliminarAsignatura(asig);
-        case 5:
+            break;
+        }
+        case 5: {
             int id;
             string asig;
-            cout "Introducir id del estudiante y nombre de la asignatura\n";
+            cout << "Introducir id del estudiante y nombre de la asignatura\n";
             cin >> id;
             cin >> asig;
-            sistema.matricular(id,asig);
-        case 6:
+            sistema.matricular(id, asig);
+            break;
+        }
+        case 6: {
             int id;
             string asig;
-            cout "Introducir id del estudiante y nombre de la asignatura\n";
+            cout << "Introducir id del estudiante y nombre de la asignatura\n";
             cin >> id;
             cin >> asig;
-            sistema.desmatricular(id,asig);
+            sistema.desmatricular(id, asig);
+            break;
+        }
         case 7:
-            listarEstudiantes();
+            sistema.listarEstudiantes();
+            break;
         case 8:
-            listarAsignaturas();
-        case 9:
-            int asig:
+            sistema.listarAsignaturas();
+            break;
+        case 9: {
+            string asig;
             cout << "Introducir nombre de la asignatura:\n";
             cin >> asig;
             sistema.estudiantesPorAsignatura(asig);
-        case 10;
+            break;
+        }
+        case 10: {
             int id;
             cout << "Introducir id del estudiante:\n";
             cin >> id;
             sistema.asignaturasDeEstudiante(id);
-
+            break;
+        }
     }
 }
-Menu(SistemaMatriculas& sistema){}
+
+/**
+ * @brief Constructor de Menu.
+ * @param sistema Sistema de matrículas sobre el que opera el menú.
+ */
+Menu::Menu(SistemaMatriculas& sistema) : sistema(sistema) {}
+
+/**
+ * @brief Ejecuta el menú.
+ */
 // TODO: implementar ejecutarMenu() con validación de entrada
-void Menu::ejecutarMenu(){
+void Menu::ejecutarMenu() {
 
 }
