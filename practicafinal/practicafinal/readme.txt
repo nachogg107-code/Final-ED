@@ -65,7 +65,7 @@ ESTRUCTURA DEL PROYECTO
     el guardado de datos tras una carga fallida. Los corregimos y probamos
     el programa.
   - Documentación: borradores de los ficheros de doc/ y tests/, los
-    comentarios Doxygen y la página principal de Doxygen.
+    comentarios Doxygen y la página principal de Doxygen asi como el Makefile completo .
 
   Justificación: lo usamos como apoyo para aprender a controlar los errores de
   entrada y para encontrar fallos y ahorrar tiempo en la documentación. 
