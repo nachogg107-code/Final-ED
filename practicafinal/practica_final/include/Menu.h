@@ -7,10 +7,22 @@
 
 #include "SistemaMatriculas.h"
 
-/**
- * @brief Muestra el menú y despacha las opciones sobre el sistema.
- * @param sistema Sistema de matrículas sobre el que se opera.
- */
-void ejecutarMenu(SistemaMatriculas& sistema);
+class Menu{
+private:
+    SistemaMatriculas sistema;
+    void mostrarOpciones()const;
+    int leerOpcion();
+    void ejecutarOpcion(int opcion);
+
+public:
+    /**
+     * @brief Muestra el menú y despacha las opciones sobre el sistema.
+     * @param sistema Sistema de matrículas sobre el que se opera.
+    */
+    Menu(SistemaMatriculas& sistema);
+    void ejecutarMenu();
+
+}
+
 
 #endif // MENU_H
