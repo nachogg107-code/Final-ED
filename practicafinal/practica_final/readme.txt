@@ -30,14 +30,25 @@ ESTRUCTURA DEL PROYECTO
   de C++ (cppreference) para el uso de std::map, std::set y ficheros (fstream/sstream).
 
 2. PARTICIPACIÓN DE CADA MIEMBRO DEL EQUIPO
-  - Miembro 1: Nour -> Implementación 
+  - Miembro 1: Nour -> Implementación de la clase Menu con todos sus metodos 
   - Miembro 2: Nacho -> Implementación de la clase Asignatura con sus métodos y de main.cpp , contenido de doc (analisis de eficiencia_txt , justificación_estructural.txt y mainpage del Doxyfile), 
   contenido de data (asignatura.txt , estudiante.txt y matriculas.txt) 
   - Miembro 3: Jorge -> Implemntacion de la clase SistemaMatriculas con todos sus métodos
     (gestión de estudiantes, asignaturas, matriculas, consultas y carga/guardado de ficheros)
 
 3. QUÉ NO FUNCIONA
-
+  
+  No se han detectado errores que impidan el uso del programa. Limitaciones
+  conocidas:
+  - No se ha implementado la parte opcional.
+  - El orden alfabético compara bytes, así que las letras con tilde van al
+    final: "Álgebra Lineal" sale la última del listado y "Física" después de
+    "Fundamentos de Programación".
+  - Los nombres no se normalizan: "cálculo" y "Cálculo" se consideran
+    asignaturas distintas, y un espacio al final del nombre también cuenta.
+  - El menú acepta IDs negativos o 0.
+  - Al guardar, se pierden las líneas de comentario (#) de los ficheros de
+    datos.
 
 4. USO DE LLM (en qué partes exactamente y justificación)
   -4. USO DE LLM (en qué partes exactamente y justificación)
@@ -59,7 +70,7 @@ ESTRUCTURA DEL PROYECTO
 
   Justificación: lo usamos como apoyo para aprender a controlar los errores de
   entrada y para encontrar fallos y ahorrar tiempo en la documentación. 
-  
+
   -Se ha usado en la implementación de las dos últimas funciones de SistemaMatriculas
    (cargarDatos y guardarDatos en la carpeta src/SistemaMatriculas.cpp), que se encargan
    de leer y escribir los ficheros de datos.
