@@ -30,8 +30,9 @@ ESTRUCTURA DEL PROYECTO
   de C++ (cppreference) para el uso de std::map, std::set y ficheros (fstream/sstream).
 
 2. PARTICIPACIÓN DE CADA MIEMBRO DEL EQUIPO
-  - Miembro 1: Nour -> 
-  - Miembro 2: Nacho ->
+  - Miembro 1: Nour -> Implementación 
+  - Miembro 2: Nacho -> Implementación de la clase Asignatura con sus métodos y de main.cpp , contenido de doc (analisis de eficiencia_txt , justificación_estructural.txt y mainpage del Doxyfile), 
+  contenido de data (asignatura.txt , estudiante.txt y matriculas.txt) 
   - Miembro 3: Jorge -> Implemntacion de la clase SistemaMatriculas con todos sus métodos
     (gestión de estudiantes, asignaturas, matriculas, consultas y carga/guardado de ficheros)
 
@@ -39,7 +40,27 @@ ESTRUCTURA DEL PROYECTO
 
 
 4. USO DE LLM (en qué partes exactamente y justificación)
+  -4. USO DE LLM (en qué partes exactamente y justificación)
 
+  Se ha usado Claude (Anthropic) en estas partes:
+
+  - cargarDatos y guardarDatos (src/SistemaMatriculas.cpp): para implementar
+    la lectura y escritura de los ficheros, porque no teníamos claro cómo
+    hacerlo. Después se revisó y se adaptó el código al proyecto.
+  - Menu.cpp y main.cpp: para completar el bucle del menú y para validar la
+    entrada (evitar bucles infinitos al escribir texto en vez de un número y
+    leer nombres con espacios).
+  - Revisión de errores: para detectar fallos como la comprobación incorrecta
+    al abrir los ficheros en cargarDatos, los listados sin saltos de línea y
+    el guardado de datos tras una carga fallida. Los corregimos y probamos
+    el programa.
+  - Documentación: borradores de los ficheros de doc/ y tests/, los
+    comentarios Doxygen y la página principal de Doxygen.
+
+  Justificación: lo usamos como apoyo para aprender a controlar los errores de
+  entrada y para encontrar fallos y ahorrar tiempo en la documentación. El
+  diseño (clases, map y set) y su defensa son del equipo.
+  
   -Se ha usado en la implementación de las dos últimas funciones de SistemaMatriculas
    (cargarDatos y guardarDatos en la carpeta src/SistemaMatriculas.cpp), que se encargan
    de leer y escribir los ficheros de datos.
