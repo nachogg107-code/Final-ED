@@ -1,6 +1,22 @@
 CASOS DE PRUEBA (descripción y resultado esperado)
 
 1. Matricular un estudiante ya matriculado:
+    - Descripción: dar de alta a un estudiante (por ejemplo, ID 1) y a una asignatura
+     (por ejemplo, "ED"), matricularlo una primera vez y volver a llamar a matricular(1, "ED").
+    - Resultado esperado: la primera matrícula se registra correctamente y la segunda
+     no duplica al estudiante en el conjunto de inscritos (std::set<int>),mostrando un aviso
+     de que ya está matriculado y manteniendo el sistema coherente.
 2. Eliminar un estudiante con matrículas activas:
+    - Descripción: matricular a un estudiante (por ejemplo, ID 1) en una o varias asignaturas y a continuación ejecutar bajaEstudiante(1).
+    - Resultado esperado: el estudiante desaparece de la colección de estudiantes y se elimina también su ID de todas las entradas de matriculas, de modo que ya no aparece en consultas por asignatura ni deja referencias huérfanas.
 3. Consultar información inexistente:
+    - Descripción: consultar asignaturas de un ID de estudiante que no existe (por ejemplo, ID 999),
+      estudiantes de una asignatura que no existe (por ejemplo, "Inexistente") o desmatricular/consultar sobre datos no registrados.
+    - Resultado esperado: el programa no falla ni accede a datos inválidos; muestra un mensaje de error claro 
+      indicando que el estudiante o la asignatura no existe y continúa ejecutándose con normalidad.
 4. Listados completos y ordenados:
+    - Descripción: registrar varios estudiantes con IDs desordenados y varias asignaturas con nombres en distinto orden, 
+      realizar algunas matrículas y ejecutar listarEstudiantes(), listarAsignaturas(), estudiantesPorAsignatura(...) y asignaturasDeEstudiante(...).
+    - Resultado esperado: todos los elementos registrados se muestran completos y ordenados automáticamente 
+      según la estructura utilizada (estudiantes ordenados por ID de menor a mayor en std::map<int, Estudiante>, y asignaturas/IDs ordenados
+      por su criterio en std::set).
