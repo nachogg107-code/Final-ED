@@ -34,7 +34,7 @@ ESTRUCTURA DEL PROYECTO
   - Miembro 2: Nacho -> Implementación de la clase Asignatura con sus métodos y de main.cpp , contenido de doc (analisis de eficiencia_txt , justificación_estructural.txt y mainpage del Doxyfile), 
   contenido de data (asignatura.txt , estudiante.txt y matriculas.txt) 
   - Miembro 3: Jorge -> Implemntacion de la clase SistemaMatriculas con todos sus métodos
-    (gestión de estudiantes, asignaturas, matriculas, consultas y carga/guardado de ficheros)
+    (gestión de estudiantes, asignaturas, matriculas, consultas y carga/guardado de ficheros), y el contenido de tests (casos_prueba.txt).
 
 3. QUÉ NO FUNCIONA
   
@@ -70,9 +70,10 @@ ESTRUCTURA DEL PROYECTO
   Justificación: lo usamos como apoyo para aprender a controlar los errores de
   entrada y para encontrar fallos y ahorrar tiempo en la documentación. 
 
-  -Se ha usado en la implementación de las dos últimas funciones de SistemaMatriculas
+  -Se ha usado Gemini en la implementación de las dos últimas funciones de SistemaMatriculas
    (cargarDatos y guardarDatos en la carpeta src/SistemaMatriculas.cpp), que se encargan
    de leer y escribir los ficheros de datos.
-   No tenia del todo claro cómo implementar correctamente estas funciones y recurrí a la IA
-   como ayuda para poder hacerla bien, revisando y adaptando después el código para que todo 
-   encajara bien con el proyecto.
+
+  Justificación: no tenia del todo claro cómo implementar correctamente estas funciones y recurrí a la IA
+  como ayuda para poder hacerla bien, revisando y adaptando después el código para que todo 
+  encajara bien con el proyecto.
