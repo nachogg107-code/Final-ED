@@ -27,3 +27,9 @@ ESTRUCTURA DEL PROYECTO
 
 4. USO DE LLM (en qué partes exactamente y justificación)
 
+  -Se ha usado en la implementación de las dos últimas funciones de SistemaMatriculas
+   (cargarDatos y guardarDatos en la carpeta src/SistemaMatriculas.cpp), que se encargan
+   de leer y escribir los ficheros de datos.
+   No tenia del todo claro cómo implementar correctamente estas funciones y recurrí a la IA
+   como ayuda para poder hacerla bien, revisando y adaptando después el código para que todo 
+   encajara bien con el proyecto.
