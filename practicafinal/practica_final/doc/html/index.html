@@ -1,0 +1,119 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sistema de gestión de matrículas universitarias: Sistema de gestión de matrículas universitarias</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sistema de gestión de matrículas universitarias
+   </div>
+   <div id="projectbrief">Práctica Final - Estructuras de Datos - UGR</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Sistema de gestión de matrículas universitarias </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p>Práctica final de Estructuras de Datos (DECSAI - UGR).</p>
+<h1><a class="anchor" id="descripcion"></a>
+Descripción</h1>
+<p>Programa de consola que gestiona estudiantes, asignaturas y las matrículas de los estudiantes en las asignaturas. Garantiza que no haya estudiantes ni asignaturas duplicados ni matrículas repetidas, y permite hacer búsquedas eficientes y listados ordenados.</p>
+<h1><a class="anchor" id="clases"></a>
+Clases</h1>
+<ul>
+<li>Estudiante: identificador único (id) y nombre. Se ordena por id.</li>
+<li>Asignatura: identificada por su nombre. Se ordena por nombre.</li>
+<li>SistemaMatriculas: núcleo del sistema; contiene las estructuras de datos y todas las operaciones (altas, bajas, matrículas, consultas y ficheros).</li>
+<li>Menu: menú interactivo por consola con control de errores de entrada.</li>
+</ul>
+<h1><a class="anchor" id="estructuras"></a>
+Estructuras de datos</h1>
+<ul>
+<li><code>map&lt;int, <a class="el" href="classEstudiante.html" title="Representa a un estudiante del sistema.">Estudiante</a>&gt;</code>: ID -&gt; estudiante. Búsqueda en O(log n) y recorrido ordenado por ID.</li>
+<li><code>set&lt;<a class="el" href="classAsignatura.html" title="Representa a una asignatura del sistema.">Asignatura</a>&gt;</code>: asignaturas sin duplicados, en orden alfabético.</li>
+<li><code>map&lt;string, set&lt;int&gt;&gt;</code>: asignatura -&gt; IDs de los estudiantes matriculados. El set impide matrículas duplicadas.</li>
+</ul>
+<p>La justificación completa está en doc/justificacion_estructuras.txt y el análisis de eficiencia en doc/analisis_eficiencia.txt.</p>
+<h1><a class="anchor" id="ficheros"></a>
+Ficheros de datos (carpeta data/)</h1>
+<ul>
+<li>estudiantes.txt: una línea por estudiante con el formato "id nombre".</li>
+<li>asignaturas.txt: una asignatura por línea.</li>
+<li>matriculas.txt: una matrícula por línea con el formato "id;asignatura".</li>
+</ul>
+<p>Las líneas vacías y las que empiezan por '#' se ignoran. Los datos se cargan al iniciar el programa y se guardan al salir.</p>
+<h1><a class="anchor" id="uso"></a>
+Compilación y uso</h1>
+<ul>
+<li><code>make</code>: compila (bin/practicafinal).</li>
+<li><code>make run</code>: compila y ejecuta.</li>
+<li><code>make doc</code>: genera esta documentación en doc/html.</li>
+<li><code>make dist</code>: limpia y crea ../practicafinal.tgz. </li>
+</ul>
+</div></div><!-- PageDoc -->
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

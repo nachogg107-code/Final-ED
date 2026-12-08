@@ -1,166 +1,165 @@
-# Formato: id_estudiante;nombre de la asignatura   (una matrícula por línea)
-1001;Estructuras de Datos
-1001;Inteligencia Artificial
-1001;Cálculo
-1002;Estructuras de Datos
-1002;Metodología de la Programación
-1002;Inteligencia Artificial
-1002;Redes de Computadores
-1002;Bases de Datos
-1003;Fundamentos de Programación
 1003;Algorítmica
-1003;Redes de Computadores
-1004;Metodología de la Programación
-1004;Inteligencia Artificial
-1004;Fundamentos de Programación
-1004;Ingeniería del Software
-1005;Inteligencia Artificial
-1005;Fundamentos de Programación
-1005;Bases de Datos
-1005;Álgebra Lineal
-1006;Metodología de la Programación
-1006;Inteligencia Artificial
 1006;Algorítmica
-1007;Estructuras de Datos
-1007;Metodología de la Programación
-1007;Fundamentos de Programación
-1007;Cálculo
-1007;Álgebra Lineal
-1008;Estructuras de Datos
-1008;Metodología de la Programación
-1008;Inteligencia Artificial
-1008;Redes de Computadores
-1009;Estructuras de Datos
-1009;Metodología de la Programación
-1009;Fundamentos de Programación
-1009;Sistemas Operativos
-1009;Ingeniería del Software
-1011;Fundamentos de Programación
-1011;Bases de Datos
-1011;Cálculo
-1012;Metodología de la Programación
-1012;Redes de Computadores
-1012;Bases de Datos
-1013;Estructuras de Datos
-1013;Inteligencia Artificial
-1013;Sistemas Operativos
-1013;Ingeniería del Software
-1015;Metodología de la Programación
-1015;Inteligencia Artificial
-1015;Fundamentos de Programación
-1015;Bases de Datos
-1016;Fundamentos de Programación
-1016;Redes de Computadores
-1016;Bases de Datos
-1016;Álgebra Lineal
-1016;Física
-1017;Estructuras de Datos
-1017;Redes de Computadores
-1017;Bases de Datos
-1017;Álgebra Lineal
-1017;Física
-1018;Fundamentos de Programación
-1018;Redes de Computadores
-1018;Cálculo
-1019;Estructuras de Datos
-1019;Inteligencia Artificial
-1019;Fundamentos de Programación
-1019;Álgebra Lineal
-1019;Ingeniería del Software
-1020;Fundamentos de Programación
-1020;Sistemas Operativos
-1020;Ingeniería del Software
-1021;Fundamentos de Programación
-1021;Bases de Datos
-1021;Sistemas Operativos
-1022;Estructuras de Datos
-1022;Fundamentos de Programación
-1022;Bases de Datos
-1022;Sistemas Operativos
-1022;Ingeniería del Software
-1023;Estructuras de Datos
-1023;Fundamentos de Programación
-1023;Sistemas Operativos
-1023;Álgebra Lineal
-1024;Inteligencia Artificial
 1024;Algorítmica
-1024;Cálculo
-1025;Inteligencia Artificial
-1025;Fundamentos de Programación
-1025;Sistemas Operativos
-1026;Fundamentos de Programación
 1026;Algorítmica
-1026;Sistemas Operativos
-1026;Cálculo
-1026;Álgebra Lineal
-1027;Estructuras de Datos
-1027;Metodología de la Programación
-1027;Bases de Datos
-1027;Sistemas Operativos
-1028;Estructuras de Datos
-1028;Inteligencia Artificial
-1028;Redes de Computadores
-1028;Sistemas Operativos
-1029;Estructuras de Datos
-1029;Inteligencia Artificial
-1029;Sistemas Operativos
-1030;Metodología de la Programación
-1030;Inteligencia Artificial
-1030;Redes de Computadores
-1030;Cálculo
-1031;Estructuras de Datos
-1031;Fundamentos de Programación
-1031;Ingeniería del Software
-1032;Estructuras de Datos
-1032;Redes de Computadores
-1032;Álgebra Lineal
-1032;Ingeniería del Software
-1033;Estructuras de Datos
-1033;Metodología de la Programación
-1033;Inteligencia Artificial
-1033;Álgebra Lineal
-1033;Ingeniería del Software
-1034;Metodología de la Programación
-1034;Bases de Datos
-1034;Sistemas Operativos
-1034;Álgebra Lineal
-1034;Física
-1035;Metodología de la Programación
 1035;Algorítmica
-1035;Redes de Computadores
-1035;Cálculo
-1035;Álgebra Lineal
-1037;Estructuras de Datos
-1037;Inteligencia Artificial
+1002;Bases de Datos
+1005;Bases de Datos
+1011;Bases de Datos
+1012;Bases de Datos
+1015;Bases de Datos
+1016;Bases de Datos
+1017;Bases de Datos
+1021;Bases de Datos
+1022;Bases de Datos
+1027;Bases de Datos
+1034;Bases de Datos
 1037;Bases de Datos
-1037;Cálculo
-1037;Ingeniería del Software
-1038;Estructuras de Datos
 1038;Bases de Datos
-1038;Ingeniería del Software
-1039;Estructuras de Datos
-1039;Metodología de la Programación
-1039;Inteligencia Artificial
 1039;Bases de Datos
-1040;Inteligencia Artificial
-1040;Redes de Computadores
-1040;Cálculo
-1041;Estructuras de Datos
-1041;Fundamentos de Programación
-1041;Redes de Computadores
 1041;Bases de Datos
-1041;Álgebra Lineal
-1042;Metodología de la Programación
-1042;Inteligencia Artificial
-1042;Fundamentos de Programación
-1043;Estructuras de Datos
-1043;Sistemas Operativos
-1043;Cálculo
-1044;Redes de Computadores
-1044;Cálculo
-1044;Álgebra Lineal
-1044;Física
-1045;Estructuras de Datos
-1045;Metodología de la Programación
-1045;Inteligencia Artificial
 1045;Bases de Datos
+1001;Cálculo
+1007;Cálculo
+1011;Cálculo
+1018;Cálculo
+1024;Cálculo
+1026;Cálculo
+1030;Cálculo
+1035;Cálculo
+1037;Cálculo
+1040;Cálculo
+1043;Cálculo
+1044;Cálculo
+1001;Estructuras de Datos
+1002;Estructuras de Datos
+1007;Estructuras de Datos
+1008;Estructuras de Datos
+1009;Estructuras de Datos
+1013;Estructuras de Datos
+1017;Estructuras de Datos
+1019;Estructuras de Datos
+1022;Estructuras de Datos
+1023;Estructuras de Datos
+1027;Estructuras de Datos
+1028;Estructuras de Datos
+1029;Estructuras de Datos
+1031;Estructuras de Datos
+1032;Estructuras de Datos
+1033;Estructuras de Datos
+1037;Estructuras de Datos
+1038;Estructuras de Datos
+1039;Estructuras de Datos
+1041;Estructuras de Datos
+1043;Estructuras de Datos
+1045;Estructuras de Datos
+1003;Fundamentos de Programación
+1004;Fundamentos de Programación
+1005;Fundamentos de Programación
+1007;Fundamentos de Programación
+1009;Fundamentos de Programación
+1011;Fundamentos de Programación
+1015;Fundamentos de Programación
+1016;Fundamentos de Programación
+1018;Fundamentos de Programación
+1019;Fundamentos de Programación
+1020;Fundamentos de Programación
+1021;Fundamentos de Programación
+1022;Fundamentos de Programación
+1023;Fundamentos de Programación
+1025;Fundamentos de Programación
+1026;Fundamentos de Programación
+1031;Fundamentos de Programación
+1041;Fundamentos de Programación
+1042;Fundamentos de Programación
+1016;Física
+1017;Física
+1034;Física
+1044;Física
+1004;Ingeniería del Software
+1009;Ingeniería del Software
+1013;Ingeniería del Software
+1019;Ingeniería del Software
+1020;Ingeniería del Software
+1022;Ingeniería del Software
+1031;Ingeniería del Software
+1032;Ingeniería del Software
+1033;Ingeniería del Software
+1037;Ingeniería del Software
+1038;Ingeniería del Software
+1001;Inteligencia Artificial
+1002;Inteligencia Artificial
+1004;Inteligencia Artificial
+1005;Inteligencia Artificial
+1006;Inteligencia Artificial
+1008;Inteligencia Artificial
+1013;Inteligencia Artificial
+1015;Inteligencia Artificial
+1019;Inteligencia Artificial
+1024;Inteligencia Artificial
+1025;Inteligencia Artificial
+1028;Inteligencia Artificial
+1029;Inteligencia Artificial
+1030;Inteligencia Artificial
+1033;Inteligencia Artificial
+1037;Inteligencia Artificial
+1039;Inteligencia Artificial
+1040;Inteligencia Artificial
+1042;Inteligencia Artificial
+1045;Inteligencia Artificial
+1002;Metodología de la Programación
+1004;Metodología de la Programación
+1006;Metodología de la Programación
+1007;Metodología de la Programación
+1008;Metodología de la Programación
+1009;Metodología de la Programación
+1012;Metodología de la Programación
+1015;Metodología de la Programación
+1027;Metodología de la Programación
+1030;Metodología de la Programación
+1033;Metodología de la Programación
+1034;Metodología de la Programación
+1035;Metodología de la Programación
+1039;Metodología de la Programación
+1042;Metodología de la Programación
+1045;Metodología de la Programación
+1002;Redes de Computadores
+1003;Redes de Computadores
+1008;Redes de Computadores
+1012;Redes de Computadores
+1016;Redes de Computadores
+1017;Redes de Computadores
+1018;Redes de Computadores
+1028;Redes de Computadores
+1030;Redes de Computadores
+1032;Redes de Computadores
+1035;Redes de Computadores
+1040;Redes de Computadores
+1041;Redes de Computadores
+1044;Redes de Computadores
+1009;Sistemas Operativos
+1013;Sistemas Operativos
+1020;Sistemas Operativos
+1021;Sistemas Operativos
+1022;Sistemas Operativos
+1023;Sistemas Operativos
+1025;Sistemas Operativos
+1026;Sistemas Operativos
+1027;Sistemas Operativos
+1028;Sistemas Operativos
+1029;Sistemas Operativos
+1034;Sistemas Operativos
+1043;Sistemas Operativos
+1005;Álgebra Lineal
+1007;Álgebra Lineal
+1016;Álgebra Lineal
+1017;Álgebra Lineal
+1019;Álgebra Lineal
+1023;Álgebra Lineal
+1026;Álgebra Lineal
+1032;Álgebra Lineal
+1033;Álgebra Lineal
+1034;Álgebra Lineal
+1035;Álgebra Lineal
+1041;Álgebra Lineal
+1044;Álgebra Lineal

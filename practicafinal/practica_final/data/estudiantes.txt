@@ -1,46 +1,45 @@
-# Formato: id nombre   (un estudiante por línea)
-1001 Irene Ruiz Ruiz
-1002 Nuria López Moreno
-1003 David Ruiz Martínez
-1004 José Hernández Fernández
-1005 Laura Torres Domínguez
-1006 María Blanco Gómez
-1007 Francisco Hernández Ramos
-1008 Lucía Hernández Domínguez
-1009 Irene Álvarez Torres
-1010 Francisco Pérez Ramos
-1011 Álvaro Moreno Martínez
-1012 Ana Díaz Martínez
-1013 David Gómez Domínguez
-1014 Cristina Fernández Muñoz
-1015 Alba Fernández Romero
-1016 Daniel Alonso Ramos
-1017 Irene Martínez Ramos
-1018 María Ramos Muñoz
-1019 Adrián Fernández Pérez
-1020 Cristina Pérez Fernández
-1021 Irene Díaz Romero
-1022 Paula Navarro López
-1023 María Sánchez Serrano
-1024 Irene Alonso Navarro
-1025 Manuel Hernández Gutiérrez
-1026 Cristina Álvarez Serrano
-1027 Sergio Muñoz Ruiz
-1028 Nuria Álvarez Hernández
-1029 Miguel Vázquez Álvarez
-1030 Pablo Serrano Hernández
-1031 Nuria Martínez López
-1032 Adrián Gutiérrez Moreno
-1033 Alba Navarro Pérez
-1034 Alejandro Vázquez Ramos
-1035 Laura Sánchez Serrano
-1036 Rubén Ramos Navarro
-1037 Pablo García Alonso
-1038 Alejandro Pérez Álvarez
-1039 Carlos Ruiz Moreno
-1040 Iván Blanco Alonso
-1041 Laura Hernández Sánchez
-1042 Cristina Romero Sánchez
-1043 Francisco Blanco López
-1044 Isabel Gutiérrez Domínguez
-1045 Lucía García Blanco
+1001;Irene Ruiz Ruiz
+1002;Nuria López Moreno
+1003;David Ruiz Martínez
+1004;José Hernández Fernández
+1005;Laura Torres Domínguez
+1006;María Blanco Gómez
+1007;Francisco Hernández Ramos
+1008;Lucía Hernández Domínguez
+1009;Irene Álvarez Torres
+1010;Francisco Pérez Ramos
+1011;Álvaro Moreno Martínez
+1012;Ana Díaz Martínez
+1013;David Gómez Domínguez
+1014;Cristina Fernández Muñoz
+1015;Alba Fernández Romero
+1016;Daniel Alonso Ramos
+1017;Irene Martínez Ramos
+1018;María Ramos Muñoz
+1019;Adrián Fernández Pérez
+1020;Cristina Pérez Fernández
+1021;Irene Díaz Romero
+1022;Paula Navarro López
+1023;María Sánchez Serrano
+1024;Irene Alonso Navarro
+1025;Manuel Hernández Gutiérrez
+1026;Cristina Álvarez Serrano
+1027;Sergio Muñoz Ruiz
+1028;Nuria Álvarez Hernández
+1029;Miguel Vázquez Álvarez
+1030;Pablo Serrano Hernández
+1031;Nuria Martínez López
+1032;Adrián Gutiérrez Moreno
+1033;Alba Navarro Pérez
+1034;Alejandro Vázquez Ramos
+1035;Laura Sánchez Serrano
+1036;Rubén Ramos Navarro
+1037;Pablo García Alonso
+1038;Alejandro Pérez Álvarez
+1039;Carlos Ruiz Moreno
+1040;Iván Blanco Alonso
+1041;Laura Hernández Sánchez
+1042;Cristina Romero Sánchez
+1043;Francisco Blanco López
+1044;Isabel Gutiérrez Domínguez
+1045;Lucía García Blanco

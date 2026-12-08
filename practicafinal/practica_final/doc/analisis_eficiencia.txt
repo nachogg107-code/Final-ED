@@ -1,10 +1,64 @@
 ANÁLISIS DE EFICIENCIA
 
+Notación: E = número de estudiantes, A = número de asignaturas,
+M = número máximo de matriculados en una asignatura, L = longitud máxima de
+un nombre de asignatura.
+
 Inserción y búsqueda en set:
--
+- set (y map) de la STL se implementan habitualmente como un árbol
+  rojo-negro, un árbol binario de búsqueda autoequilibrado. Su altura es
+  O(log n) siempre, incluso en el peor caso.
+- Inserción: O(log n). Se baja desde la raíz comparando con operator< y se
+  rebalancea con un número constante de rotaciones.
+- Búsqueda (find, count): O(log n).
+- Borrado (erase): O(log n).
+- Recorrido completo con iteradores: O(n), y sale ordenado (recorrido
+  inorden).
+- En nuestro sistema: set<Asignatura> cuesta O(log A) por inserción o
+  búsqueda y cada comparación de nombres cuesta O(L), luego O(L log A) en
+  rigor. set<int> de matriculados cuesta O(log M).
 
 Inserción y búsqueda en map:
--
+- Mismo coste que set, ya que usa la misma estructura interna con pares
+  clave-valor: inserción, búsqueda y borrado en O(log n); recorrido en O(n)
+  ordenado por clave.
+- map<int, Estudiante>: buscar o dar de alta un estudiante por ID es
+  O(log E).
+- map<string, set<int>>: localizar una asignatura es O(log A) (con O(L) por
+  comparación) y matricular un estudiante es O(log A + log M).
+- Operaciones del sistema:
+    altaEstudiante ........... O(log E)
+    crearAsignatura .......... O(log A)
+    matricular ............... O(log E + log A + log M)
+    desmatricular ............ O(log A + log M)
+    estudiantesPorAsignatura . O(log A + M log E)
+    listarEstudiantes ........ O(E)
+    listarAsignaturas ........ O(A)
+    eliminarAsignatura ....... O(log A + M) (se destruye su set)
+    bajaEstudiante ........... O(A log M + log E)  (recorre todas las
+                               asignaturas para borrar la matrícula)
+    asignaturasDeEstudiante .. O(A log M)
+- Los puntos más costosos son bajaEstudiante y asignaturasDeEstudiante,
+  porque matriculas está indexado por asignatura y no por estudiante. Es una
+  decisión consciente: A (número de asignaturas) es pequeño y estable frente
+  a E, así que el coste sigue siendo razonable.
+- Nota: operator[] sobre un map inserta la clave si no existe. Por eso se
+  usa find() para consultar y solo se usa matriculas[asignatura] tras
+  comprobar que la asignatura existe.
 
 Impacto en la escalabilidad del sistema:
--
+- Como el coste crece de forma logarítmica, duplicar el número de estudiantes
+  solo añade una comparación más por operación. Con 1.000.000 de estudiantes
+  se necesitan unas 20 comparaciones; con una búsqueda lineal (vector)
+  serían hasta 1.000.000.
+- La unicidad (IDs, asignaturas, matrículas) la garantiza la estructura, sin
+  recorridos adicionales para detectar duplicados.
+- Los listados ordenados no requieren ordenar: salen en O(n) por el
+  recorrido inorden.
+- Inconvenientes: cada nodo del árbol ocupa memoria extra (punteros y color)
+  y el acceso es menos amigable a la caché que un vector. Una tabla hash
+  (unordered_map) daría O(1) medio, pero perdería el orden, que aquí es un
+  requisito.
+- Para el tamaño real del problema (miles de estudiantes, decenas de
+  asignaturas) el rendimiento es más que suficiente, y el diseño sigue
+  siendo válido si crece el volumen de datos.

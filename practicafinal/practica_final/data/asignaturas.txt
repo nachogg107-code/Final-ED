@@ -1,12 +1,12 @@
-Estructuras de Datos
-Metodología de la Programación
-Inteligencia Artificial
-Fundamentos de Programación
 Algorítmica
-Redes de Computadores
 Bases de Datos
-Sistemas Operativos
 Cálculo
-Álgebra Lineal
+Estructuras de Datos
+Fundamentos de Programación
 Física
 Ingeniería del Software
+Inteligencia Artificial
+Metodología de la Programación
+Redes de Computadores
+Sistemas Operativos
+Álgebra Lineal
