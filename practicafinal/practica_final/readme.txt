@@ -58,8 +58,7 @@ ESTRUCTURA DEL PROYECTO
     comentarios Doxygen y la página principal de Doxygen.
 
   Justificación: lo usamos como apoyo para aprender a controlar los errores de
-  entrada y para encontrar fallos y ahorrar tiempo en la documentación. El
-  diseño (clases, map y set) y su defensa son del equipo.
+  entrada y para encontrar fallos y ahorrar tiempo en la documentación. 
   
   -Se ha usado en la implementación de las dos últimas funciones de SistemaMatriculas
    (cargarDatos y guardarDatos en la carpeta src/SistemaMatriculas.cpp), que se encargan
