@@ -1,4 +1,3 @@
-# Formato: nombre de la asignatura   (una por línea)
 Estructuras de Datos
 Metodología de la Programación
 Inteligencia Artificial

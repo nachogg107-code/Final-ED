@@ -1,10 +1,51 @@
+Justificacion estructuras
+ · TXT
 JUSTIFICACIÓN DE LAS ESTRUCTURAS DE DATOS
-
+ 
 Parte obligatoria (set / map):
--
-
+- map<int, Estudiante> estudiantes (ID -> Estudiante)
+  El ID es único, así que es la clave natural. Un map impide por construcción
+  dos estudiantes con el mismo ID (altaEstudiante comprueba con find antes de
+  insertar y avisa si ya existe). La búsqueda por ID es O(log n) y recorrer el
+  map con iteradores devuelve los estudiantes ya ordenados por ID, que es lo
+  que pide el listado. Las claves inexistentes se tratan siempre con find()
+  y comparando con end(), nunca con operator[] sobre un ID desconocido, para
+  no crear entradas vacías por accidente.
+ 
+- set<Asignatura> asignaturas
+  Las asignaturas no pueden duplicarse: un set rechaza la segunda inserción
+  (insert devuelve un par cuyo segundo valor es false) y no hace falta
+  comprobar nada a mano. Además el recorrido es en orden alfabético sin
+  ordenar nada aparte. Se usa una clase Asignatura (y no un string suelto)
+  porque el enunciado la exige y permite ampliarla en el futuro.
+ 
+- map<string, set<int>> matriculas (asignatura -> IDs matriculados)
+  Modela la relación N:M entre estudiantes y asignaturas. El map localiza la
+  asignatura en O(log A) y el set<int> de IDs garantiza que un estudiante no
+  puede estar matriculado dos veces en la misma asignatura (insert devuelve
+  false si ya estaba) y mantiene los IDs ordenados. Se guardan solo IDs, no
+  copias de Estudiante, para que haya una única fuente de verdad (el map de
+  estudiantes) y no puedan aparecer datos inconsistentes.
+ 
+- Consistencia entre las tres estructuras:
+  * Al crear una asignatura se crea su entrada vacía en matriculas.
+  * Al eliminar una asignatura se borra de asignaturas y de matriculas.
+  * Al dar de baja a un estudiante se borra su ID de todos los sets de
+    matriculas (baja en cascada) y después del map de estudiantes.
+  * matricular solo acepta estudiantes y asignaturas que existan.
+ 
 Criterio de ordenación (operator<):
--
-
+- Estudiante: por id (int). El id es el identificador único, por lo que dos
+  estudiantes con el mismo id se consideran equivalentes, y el orden numérico
+  es el que pide el enunciado para listar estudiantes.
+- Asignatura: por nombre (orden lexicográfico de string). El nombre
+  identifica a la asignatura, así que dos asignaturas con el mismo nombre
+  son equivalentes para el set (no se duplican) y los listados salen en
+  orden alfabético.
+- En ambos casos se compara un único campo con el operador < de int o
+  string, que es un orden débil estricto (irreflexivo, asimétrico y
+  transitivo), requisito de set y map. Los const del operador permiten
+  usarlo con contenedores constantes.
+ 
 Parte opcional (otras estructuras distintas de set/map):
--
+- No se ha implementado parte opcional en esta entrega.
