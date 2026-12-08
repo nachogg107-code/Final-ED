@@ -51,8 +51,7 @@ ESTRUCTURA DEL PROYECTO
     datos.
 
 4. USO DE LLM (en qué partes exactamente y justificación)
-  -4. USO DE LLM (en qué partes exactamente y justificación)
-
+ 
   Se ha usado Claude (Anthropic) en estas partes:
 
   - cargarDatos y guardarDatos (src/SistemaMatriculas.cpp): para implementar
